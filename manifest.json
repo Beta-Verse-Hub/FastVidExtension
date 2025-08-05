@@ -4,12 +4,18 @@
     "author" : "Baibhav Kumar Jha",
     "version" : "1.0.0",
     "manifest_version" : 3,
+    "icons": {
+        "128": "icon.png"
+    },
     "permissions": [
         "activeTab",
         "scripting"
     ],
     "action" : {
         "default_popup" : "index.html",
-        "default_title" : "Fast Vid"
+        "default_title" : "Fast Vid",
+        "default_icon" : {
+            "128": "icon.png"
+        }
     }
 }
